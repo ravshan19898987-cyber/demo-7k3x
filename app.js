@@ -94,8 +94,20 @@
   // ---------- do'kon ko'rinishi ----------
   function renderShop() {
     view = 'shop';
+    const heroP = Object.values(products).find(p => p.video);
+    let hero = null;
+    if (heroP) {
+      const v = h('video', { src: '' + heroP.video, poster: heroP.photo ? '' + heroP.photo : null,
+                             loop: '', playsinline: '', preload: 'auto' });
+      v.muted = true; v.autoplay = true;
+      hero = h('div', { class: 'hero' }, v, h('div', { class: 'shade' }),
+        h('div', { class: 'txt' }, h('small', null, 'Yangi kolleksiya'), h('b', null, 'Turkiyadan kiyimlar'),
+          h('button', { onclick: () => document.getElementById('chips').scrollIntoView({ behavior: 'smooth' }) }, "Ko'rish")));
+    }
     $app.replaceChildren(
-      h('div', { class: 'head' }, h('h1', null, CATALOG.shop_name)),
+      h('div', { class: 'head' }, h('span', { class: 'sp' }), h('h1', null, CATALOG.shop_name.replace(/[^\p{L}\p{N}\s']/gu, '').trim()),
+        h('button', { class: 'bag', id: 'bagBtn', onclick: () => { if (count()) showCart(); } }, 'Savat (' + count() + ')')),
+      hero,
       h('div', { class: 'chips', id: 'chips' }),
       h('div', { class: 'grid', id: 'grid' })
     );
@@ -109,7 +121,8 @@
     const left = box.scrollLeft;
     const mk = (id, name) => h('button', { class: 'chip' + (activeCat === id ? ' on' : ''),
       onclick: () => { activeCat = id; renderChips(); renderGrid(); } }, name);
-    box.replaceChildren(mk('all', '✨ Hammasi'), ...CATALOG.categories.map(c => mk(c.id, c.name)));
+    const clean = s => s.replace(/^[^\p{L}\p{N}]+/u, '').trim();
+    box.replaceChildren(mk('all', 'Hammasi'), ...CATALOG.categories.map(c => mk(c.id, clean(c.name))));
     box.scrollLeft = left;
   }
 
@@ -118,10 +131,12 @@
     const grid = document.getElementById('grid');
     if (!list.length) { grid.replaceChildren(h('p', { class: 'empty' }, "Bu bo'limda mahsulot yo'q")); return; }
     grid.replaceChildren(...list.map(p => h('div', { class: 'card' },
-      h('div', { class: 'pw' }, picture(p), p.video ? h('span', { class: 'play' }, '▶ video') : null),
+      h('div', { class: 'pw' }, picture(p),
+        p.old_price ? h('span', { class: 'disc' }, '-' + Math.round((1 - p.price / p.old_price) * 100) + '%') : null,
+        p.video ? h('span', { class: 'play' }, '▶ video') : null),
       h('div', { class: 'info' },
         h('div', { class: 'name' }, p.name),
-        h('div', { class: 'price' }, p.old_price ? h('s', { class: 'old' }, money(p.old_price)) : null, money(p.price)),
+        h('div', { class: 'price' + (p.old_price ? ' sale' : '') }, p.old_price ? h('s', { class: 'old' }, money(p.old_price)) : null, money(p.price)),
         stepper(p.id)))));
   }
 
@@ -197,6 +212,8 @@
     }
     $fb.hidden = inTg || !show;
     if (!$fb.hidden) $fb.textContent = mainLabel();
+    const bag = document.getElementById('bagBtn');
+    if (bag) bag.textContent = 'Savat (' + count() + ')';
   }
   if (inTg) {
     tg.MainButton.onClick(onMain);
