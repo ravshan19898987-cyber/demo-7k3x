@@ -1,0 +1,314 @@
+{
+  "shop_name": "Happy Shopping 🛒",
+  "currency": "so'm",
+  "about": "Happy Shopping — Turkiyadan kiyim va aksessuarlar.\nBuyurtma va savollar uchun shu bot orqali yozing.",
+  "categories": [
+    {
+      "id": "ayollar",
+      "name": "👗 Ayollar kiyimi",
+      "products": [
+        {
+          "id": "w1",
+          "name": "Lasina (ichi mayin mexli)",
+          "price": 85000,
+          "desc": "Made in Turkiya. Razmer: S, M, L, XL, XXL",
+          "photo": "p02.jpg",
+          "video": "v_w1.mp4"
+        },
+        {
+          "id": "w2",
+          "name": "Trikotaj kostyum (oq-yashil)",
+          "price": 300000,
+          "desc": "Made in Turkiya. Sviter va shim",
+          "photo": "p03.jpg",
+          "old_price": 375000,
+          "video": "v_w2.mp4"
+        },
+        {
+          "id": "w3",
+          "name": "Ko'k sviter «Ko'z»",
+          "price": 269000,
+          "desc": "Made in Turkiya. Kloti bilan, standart razmer",
+          "photo": "p09.jpg",
+          "old_price": 399000,
+          "extra": [
+            "p10.jpg"
+          ],
+          "video": "v_w3.mp4"
+        },
+        {
+          "id": "w4",
+          "name": "Qizil sviter (kloti bilan)",
+          "price": 275000,
+          "desc": "Made in Turkiya. Standart razmer",
+          "photo": "p11.jpg",
+          "old_price": 375000,
+          "extra": [
+            "p12.jpg"
+          ],
+          "video": "v_w4.mp4"
+        },
+        {
+          "id": "w5",
+          "name": "Qora-oq sviter (zanjirli)",
+          "price": 199000,
+          "desc": "Made in Turkiya. Standart razmer",
+          "photo": "p13.jpg",
+          "old_price": 375000,
+          "extra": [
+            "p14.jpg"
+          ],
+          "video": "v_w5.mp4"
+        },
+        {
+          "id": "w6",
+          "name": "Yashil kostyum (zanjirli)",
+          "price": 239000,
+          "desc": "Made in Turkiya. Standart razmer",
+          "photo": "p21.jpg",
+          "old_price": 375000,
+          "extra": [
+            "p22.jpg",
+            "p23.jpg"
+          ],
+          "video": "v_w6.mp4"
+        },
+        {
+          "id": "w7",
+          "name": "Yashil sviter (zanjirli cho'ntak)",
+          "price": 280000,
+          "desc": "Made in Turkiya. Standart razmer",
+          "photo": "p55.jpg",
+          "old_price": 399000,
+          "video": "v_w7.mp4"
+        },
+        {
+          "id": "w8",
+          "name": "Qizil kostyum (marjonli)",
+          "price": 280000,
+          "desc": "Made in Turkiya. Standart razmer",
+          "photo": "p57.jpg",
+          "old_price": 400000,
+          "extra": [
+            "p56.jpg",
+            "p58.jpg"
+          ],
+          "video": "v_w8.mp4"
+        },
+        {
+          "id": "w9",
+          "name": "Yubka (tugmali, kamarli)",
+          "price": 290000,
+          "desc": "Made in Turkiya. Razmer: 42-44-50-52",
+          "photo": "p35.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bolalar",
+      "name": "🧸 Bolalar kiyimi",
+      "products": [
+        {
+          "id": "b1",
+          "name": "Mevsimlik komplekt «Minitix»",
+          "price": 215000,
+          "desc": "Made in Turkiya. 2-3-4-5 yosh",
+          "photo": "p04.jpg",
+          "video": "v_b1.mp4"
+        },
+        {
+          "id": "b2",
+          "name": "Mevsimlik komplekt (Dior uslubi)",
+          "price": 215000,
+          "desc": "Made in Turkiya. 2 va 4 yosh razmerlari qoldi",
+          "photo": "p07.jpg"
+        },
+        {
+          "id": "b3",
+          "name": "Qizlar jinsisi",
+          "price": 149000,
+          "desc": "Made in Turkiya. 10/11 va 12/13 yosh. Nalichida",
+          "photo": "p08.jpg"
+        },
+        {
+          "id": "b4",
+          "name": "Troyka (bolalar uchun)",
+          "price": 149000,
+          "desc": "Made in Turkiya. Razmer: 3-6-9 oy",
+          "photo": "p15.jpg",
+          "old_price": 180000
+        },
+        {
+          "id": "b5",
+          "name": "Yomg'irlik kurtka komplekti",
+          "price": 150000,
+          "desc": "Made in Turkiya. 9-12-18 oylik. Nalichida",
+          "photo": "p16.jpg"
+        },
+        {
+          "id": "b6",
+          "name": "Dvoyka «Ayiqcha»",
+          "price": 90000,
+          "desc": "Made in Turkiya. 3-6-9 oy",
+          "photo": "p18.jpg",
+          "extra": [
+            "p17.jpg"
+          ]
+        },
+        {
+          "id": "b7",
+          "name": "Dvoyka (bantikli)",
+          "price": 105000,
+          "desc": "Made in Turkiya. Razmer: 6/9, 9/12, 12/18 oy",
+          "photo": "p19.jpg"
+        },
+        {
+          "id": "b8",
+          "name": "Kombinzon (chaqaloq)",
+          "price": 90000,
+          "desc": "Made in Turkiya. Razmer: 3-6-9-12 oy",
+          "photo": "p20.jpg"
+        },
+        {
+          "id": "b9",
+          "name": "To'qima komplekt (1-2-3 yosh)",
+          "price": 160000,
+          "desc": "Made in Turkiya. 1-2-3 yosh",
+          "photo": "p27.jpg"
+        },
+        {
+          "id": "b10",
+          "name": "Qishki kombinzon (ichi junli)",
+          "price": 210000,
+          "desc": "Made in Turkiya. 6-9-12 oylik. Qalin, ichi junli",
+          "photo": "p28.jpg",
+          "old_price": 250000,
+          "video": "v_b10.mp4"
+        },
+        {
+          "id": "b11",
+          "name": "Barbie komplekt",
+          "price": 99000,
+          "desc": "Made in Turkiya. 4-5-6 yosh. Nalichida",
+          "photo": "p29.jpg"
+        },
+        {
+          "id": "b12",
+          "name": "Pijama «Batman» (1-2-3 yosh)",
+          "price": 79000,
+          "desc": "Made in Turkiya. 1-2-3 yosh. Nalichida",
+          "photo": "p30.jpg"
+        },
+        {
+          "id": "b13",
+          "name": "Pijama «Batman» (4-6 yosh)",
+          "price": 79000,
+          "desc": "Made in Turkiya. 4-6 yosh",
+          "photo": "p31.jpg"
+        },
+        {
+          "id": "b14",
+          "name": "Sviter va yubka-shortik",
+          "price": 200000,
+          "desc": "Made in Turkiya. 7-8-9-10 yosh",
+          "photo": "p37.jpg"
+        },
+        {
+          "id": "b15",
+          "name": "Qizlar ko'ylagi va ryukzak",
+          "price": 260000,
+          "desc": "Made in Turkiya. 4 yosh razmer qoldi",
+          "photo": "p38.jpg",
+          "old_price": 300000
+        },
+        {
+          "id": "b16",
+          "name": "Chaqaloq to'plami «Barbie»",
+          "price": 75000,
+          "desc": "0-3 oylik",
+          "photo": "p39.jpg"
+        }
+      ]
+    },
+    {
+      "id": "aksessuar",
+      "name": "🎀 Aksessuarlar",
+      "products": [
+        {
+          "id": "a1",
+          "name": "Sochbog'lar (bantikli)",
+          "price": 25000,
+          "desc": "Made in Turkiya",
+          "photo": "p32.jpg"
+        },
+        {
+          "id": "a2",
+          "name": "Chaqaloq shapkalari",
+          "price": 30000,
+          "desc": "Made in Turkiya",
+          "photo": "p33.jpg"
+        },
+        {
+          "id": "a3",
+          "name": "Ovqatlanish pechi (naqshli)",
+          "price": 40000,
+          "desc": "Made in Turkiya",
+          "photo": "p34.jpg"
+        },
+        {
+          "id": "a4",
+          "name": "Sochbog' (xol-xol)",
+          "price": 40000,
+          "desc": "Made in Turkiya",
+          "photo": "p36.jpg"
+        }
+      ]
+    },
+    {
+      "id": "taqinchoq",
+      "name": "💍 Taqinchoqlar",
+      "products": [
+        {
+          "id": "t1",
+          "name": "Soat to'plami (yashil)",
+          "price": 70000,
+          "desc": "Soat, bilaguzuk, sirg'a, marjon va uzuk qutida",
+          "photo": "p43.jpg",
+          "old_price": 100000
+        },
+        {
+          "id": "t2",
+          "name": "Soat to'plami (pushti)",
+          "price": 70000,
+          "desc": "Soat, bilaguzuk, sirg'a, marjon va uzuk qutida",
+          "photo": "p45.jpg",
+          "old_price": 100000
+        },
+        {
+          "id": "t3",
+          "name": "Soat to'plami (qora)",
+          "price": 70000,
+          "desc": "Soat, bilaguzuk, sirg'a, marjon va uzuk qutida",
+          "photo": "p46.jpg",
+          "old_price": 100000
+        },
+        {
+          "id": "t4",
+          "name": "Uzuklar to'plami",
+          "price": 50000,
+          "desc": "Zumrad toshli uzuklar",
+          "photo": "p44.jpg",
+          "old_price": 100000
+        },
+        {
+          "id": "t5",
+          "name": "Sirg'a va marjon (zumrad)",
+          "price": 50000,
+          "desc": "To'plam",
+          "photo": "p47.jpg",
+          "old_price": 60000
+        }
+      ]
+    }
+  ]
+}
